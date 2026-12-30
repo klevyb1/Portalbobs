@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-MQD76GLB1S"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-MQD76GLB1S');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arquivo — todas as matérias — Portal Bobs</title>
+<meta name="description" content="Todas as matérias do Portal Bobs, da mais recente à mais antiga.">
+<link rel="canonical" href="https://portalbobs.vercel.app/arquivo.html">
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#000000">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: #000; color: #fff; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.5; }
+  a { color: inherit; text-decoration: none; }
+  .wrap { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+  header { border-bottom: 1px solid #1c1c1c; position: sticky; top: 0; background: rgba(0,0,0,.92); backdrop-filter: blur(6px); z-index: 10; }
+  .header-in { max-width: 1100px; margin: 0 auto; padding: 12px 20px; display: flex; align-items: center; gap: 24px; flex-wrap: wrap; }
+  .header-in img { height: 44px; width: auto; }
+  nav { display: flex; gap: 22px; margin-left: auto; font-size: 15px; font-weight: 600; }
+  nav a { color: #ccc; }
+  nav a:hover { color: #fff; }
+  .btn-ig { background: linear-gradient(90deg, #00c6ff, #00e68a); color: #000; font-weight: 800; padding: 9px 18px; border-radius: 999px; font-size: 14px; white-space: nowrap; }
+  .btn-yt { background: #ff0000; color: #fff; font-weight: 800; padding: 9px 18px; border-radius: 999px; font-size: 14px; white-space: nowrap; }
+  .btn-mail { background: #111; color: #fff; font-weight: 800; padding: 9px 18px; border-radius: 999px; font-size: 14px; white-space: nowrap; border: 1px solid #444; }
+  .header-btns { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-left: auto; }
+  .header-btns a.ic { width: 40px; height: 40px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; padding: 0; }
+  .header-btns a.ic svg { width: 20px; height: 20px; display: block; }
+  .ic-ig { background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); }
+  .ic-yt { background: #ff0000; }
+  .ic-x { background: #fff; }
+  .ic-mail { background: #111; border: 1px solid #444; }
+  .hero { text-align: center; padding: 56px 20px 40px; }
+  .hero img { width: min(340px, 72vw); height: auto; }
+  .hero .grad { height: 6px; width: min(340px, 72vw); margin: 18px auto 22px; background: linear-gradient(90deg, #00c6ff, #00e68a); border-radius: 3px; }
+  .hero h1 { font-size: clamp(22px, 4vw, 34px); font-weight: 800; max-width: 720px; margin: 0 auto 12px; }
+  .hero p { color: #bbb; font-size: 17px; max-width: 640px; margin: 0 auto 24px; }
+  .hero .btn-ig { font-size: 16px; padding: 12px 26px; display: inline-block; }
+  section { padding: 36px 0 8px; }
+  h2 { font-size: 26px; font-weight: 800; margin-bottom: 6px; }
+  .sub { color: #999; margin-bottom: 22px; font-size: 15px; }
+  .destaque { display: flex; gap: 24px; background: #0d0d0d; border: 1px solid #1e1e1e; border-radius: 14px; overflow: hidden; margin: 8px 0 36px; }
+  .destaque img { width: 46%; object-fit: cover; display: block; }
+  .destaque-body { padding: 26px 26px 26px 0; }
+  .badge { display: inline-block; background: linear-gradient(90deg, #00c6ff, #00e68a); color: #000; font-weight: 800; font-size: 12px; letter-spacing: 1px; padding: 5px 12px; border-radius: 999px; margin-bottom: 12px; }
+  .destaque h2 { font-size: clamp(22px, 3vw, 30px); margin-bottom: 10px; }
+  .destaque p { color: #bbb; font-size: 16px; margin-bottom: 14px; }
+  .destaque time { color: #888; font-size: 14px; display: block; margin-bottom: 6px; }
+  .destaque .soon { color: #00e68a; font-weight: 700; font-size: 14px; }
+  @media (max-width: 640px) { .destaque { flex-direction: column; } .destaque img { width: 100%; } .destaque-body { padding: 0 20px 22px; } }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 20px; }
+  .card { background: #0d0d0d; border: 1px solid #1e1e1e; border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; transition: transform .15s ease, border-color .15s ease; }
+  .card:hover { transform: translateY(-3px); border-color: #333; }
+  .card img { width: 100%; height: auto; display: block; aspect-ratio: 4 / 5; object-fit: cover; }
+  .card-body { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+  .card-body h3 { font-size: 16px; line-height: 1.35; font-weight: 700; }
+  .card-body time { color: #888; font-size: 13px; }
+  .card-body .go { margin-top: auto; color: #00e68a; font-weight: 700; font-size: 14px; }
+  .reels-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 20px; }
+  .reel { position: relative; border-radius: 14px; overflow: hidden; border: 1px solid #1e1e1e; background: #0d0d0d; display: block; }
+  .reel img { width: 100%; height: auto; display: block; aspect-ratio: 9 / 16; object-fit: cover; }
+  .reel .play { position: absolute; top: 12px; left: 12px; background: rgba(0,0,0,.65); color: #fff; font-size: 12px; font-weight: 800; padding: 5px 10px; border-radius: 999px; }
+  .reel .info { padding: 12px 14px 14px; }
+  .reel .info h3 { font-size: 15px; line-height: 1.35; font-weight: 700; margin-bottom: 6px; }
+  .reel .info time { color: #888; font-size: 13px; }
+  .about { background: #0d0d0d; border: 1px solid #1e1e1e; border-radius: 14px; padding: 26px; margin-top: 20px; }
+  .about p { color: #ccc; margin-bottom: 12px; font-size: 16px; }
+  .about p:last-child { margin-bottom: 0; }
+  footer { border-top: 1px solid #1c1c1c; margin-top: 48px; padding: 28px 0 36px; text-align: center; color: #888; font-size: 14px; }
+  footer img { height: 40px; width: auto; margin-bottom: 12px; }
+  footer a { color: #00e68a; font-weight: 700; }
+  .temas { position: relative; }
+  .btn-temas { background: #111; color: #fff; border: 1px solid #333; font: inherit; font-weight: 700; font-size: 15px; padding: 9px 16px; border-radius: 999px; cursor: pointer; white-space: nowrap; }
+  .btn-temas:hover { border-color: #00e68a; }
+  .temas-menu { position: absolute; top: calc(100% + 8px); left: 0; background: #0d0d0d; border: 1px solid #2a2a2a; border-radius: 14px; padding: 6px; min-width: 210px; z-index: 50; box-shadow: 0 12px 32px rgba(0,0,0,.6); }
+  .temas-menu button { display: block; width: 100%; text-align: left; background: none; border: 0; color: #ddd; font: inherit; font-size: 15px; font-weight: 600; padding: 10px 12px; border-radius: 9px; cursor: pointer; }
+  .temas-menu button:hover { background: #1c1c1c; color: #fff; }
+  .temas-menu button.ativo { color: #00e68a; }
+  .nenhum-tema { color: #999; font-size: 15px; padding: 12px 0 24px; }
+  @media (max-width: 600px) {
+    nav { display: none; }
+    .header-in { justify-content: space-between; }
+  }
+
+  .ticker { background: #0d0d0d; border-bottom: 1px solid #1e1e1e; display: flex; align-items: stretch; overflow: hidden; }
+  .ticker-label { background: #e10600; color: #fff; font-weight: 800; font-size: 13px; letter-spacing: .5px; padding: 9px 14px; display: flex; align-items: center; gap: 7px; white-space: nowrap; flex-shrink: 0; }
+  .ticker-viewport { overflow: hidden; flex: 1; display: flex; align-items: center; }
+  .ticker-track { display: flex; align-items: center; white-space: nowrap; animation: tick 80s linear infinite; will-change: transform; }
+  .ticker:hover .ticker-track { animation-play-state: paused; }
+  .ticker-track a { color: #ddd; font-size: 14px; padding: 0 16px; text-decoration: none; }
+  .ticker-track a:hover { color: #00e68a; }
+  .ticker-track .sep { color: #e10600; font-size: 14px; }
+  @keyframes tick { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+  .lives { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  @media (max-width: 700px) { .lives { grid-template-columns: 1fr; } }
+  .live-player { position: relative; padding-top: 56.25%; background: #000; border-radius: 12px; overflow: hidden; }
+  .live-player iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+  .live h3 { font-size: 17px; margin: 12px 0 6px; }
+  .live p { color: #aaa; font-size: 14px; line-height: 1.5; }
+  .live p a { color: #00e68a; font-weight: 700; }
+  .dot { display: inline-block; width: 11px; height: 11px; border-radius: 50%; background: #ff2b2b; margin-right: 8px; animation: pulse 1.6s infinite; }
+  @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
+
+  .busca { display: flex; gap: 10px; margin: 4px 0 12px; }
+  .busca input { flex: 1; background: #111; border: 1px solid #333; color: #fff; font: inherit; font-size: 16px; padding: 12px 16px; border-radius: 999px; outline: none; min-width: 0; }
+  .busca input:focus { border-color: #00e68a; }
+  .busca button { background: #111; color: #fff; border: 1px solid #333; font: inherit; font-weight: 700; font-size: 14px; padding: 0 18px; border-radius: 999px; cursor: pointer; white-space: nowrap; }
+  .busca button:hover { border-color: #00e68a; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 18px; color: #888; font-size: 14px; }
+  .chip-busca { background: #1a1a1a; border: 1px solid #2a2a2a; color: #ddd; font: inherit; font-size: 14px; font-weight: 600; padding: 7px 14px; border-radius: 999px; cursor: pointer; }
+  .chip-busca:hover { border-color: #00e68a; color: #fff; }
+
+  .especial-in { display: flex; gap: 28px; align-items: center; justify-content: space-between; background: #0d0d0d; border: 1px solid #1e1e1e; border-radius: 14px; padding: 28px; margin: 8px 0 36px; }
+  @media (max-width: 700px) { .especial-in { flex-direction: column; align-items: flex-start; } }
+  .especial-txt h2 { font-size: clamp(22px, 3vw, 30px); margin: 10px 0 8px; }
+  .especial-txt p { color: #bbb; font-size: 16px; }
+  .contador { display: flex; gap: 10px; flex-shrink: 0; }
+  .cd { background: #000; border: 1px solid #2a2a2a; border-radius: 12px; padding: 14px 10px; min-width: 74px; text-align: center; }
+  .cd span { display: block; font-size: 32px; font-weight: 800; color: #00e68a; font-variant-numeric: tabular-nums; }
+  .cd small { color: #888; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; }
+  .cd-fim { text-align: center; font-size: 22px; font-weight: 800; color: #00e68a; margin: 8px 0 36px; }
+  #vaquinha { text-align: center; margin: 8px 0 36px; }
+  #vaquinha h2 { font-size: clamp(22px, 3vw, 30px); margin-bottom: 10px; }
+  .vaq-txt { color: #bbb; font-size: 16px; max-width: 640px; margin: 0 auto 18px; line-height: 1.6; }
+  .pix-box { display: inline-flex; gap: 12px; align-items: center; background: #0d0d0d; border: 1px solid #2a2a2a; border-radius: 999px; padding: 10px 10px 10px 20px; max-width: 100%; flex-wrap: wrap; justify-content: center; }
+  .pix-box span { color: #888; font-size: 14px; font-weight: 700; }
+  .pix-box code { color: #fff; font-size: 16px; font-weight: 700; word-break: break-all; }
+  .pix-box button { background: #00e68a; color: #000; border: 0; font: inherit; font-weight: 800; font-size: 14px; padding: 10px 18px; border-radius: 999px; cursor: pointer; }
+  .pix-em-breve { color: #888; font-size: 14px; }
+
+  .pix-qr { width: 220px; margin: 0 auto 18px; }
+  .pix-qr img { width: 100%; height: auto; display: block; border-radius: 14px; background: #fff; padding: 8px; }
+
+  .ver-mais { text-align: center; margin: 26px 0 6px; }
+  .btn-ver-mais { display: inline-block; background: #111; color: #fff; border: 1px solid #333; font-weight: 700; padding: 12px 26px; border-radius: 999px; font-size: 15px; text-decoration: none; }
+  .btn-ver-mais:hover { border-color: #00e68a; color: #00e68a; }
+
+  .ticker { background: #0d0d0d; border-bottom: 1px solid #1e1e1e; display: flex; align-items: stretch; overflow: hidden; }
+  .ticker-label { background: #e10600; color: #fff; font-weight: 800; font-size: 13px; letter-spacing: .5px; padding: 9px 14px; display: flex; align-items: center; gap: 7px; white-space: nowrap; flex-shrink: 0; }
+  .ticker-viewport { overflow: hidden; flex: 1; display: flex; align-items: center; }
+  .ticker-track { display: flex; align-items: center; white-space: nowrap; animation: tick 80s linear infinite; will-change: transform; }
+  .ticker:hover .ticker-track { animation-play-state: paused; }
+  .ticker-track a { color: #ddd; font-size: 14px; padding: 0 16px; text-decoration: none; }
+  .ticker-track a:hover { color: #00e68a; }
+  .ticker-track .sep { color: #e10600; font-size: 14px; }
+  @keyframes tick { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  .dot { display: inline-block; width: 11px; height: 11px; border-radius: 50%; background: #ff2b2b; margin-right: 8px; animation: pulse 1.6s infinite; }
+  @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
+
+  .arquivo { max-width: 760px; margin: 0 auto; padding: 28px 20px 40px; }
+  .arquivo h1 { font-size: clamp(26px, 5vw, 36px); margin: 8px 0 6px; }
+  .arquivo .sub { color: #888; margin-bottom: 18px; }
+  .arquivo .filtro { width: 100%; background: #111; border: 1px solid #333; color: #fff; font: inherit; font-size: 16px; padding: 12px 16px; border-radius: 999px; outline: none; margin-bottom: 20px; box-sizing: border-box; }
+  .arquivo .filtro:focus { border-color: #00e68a; }
+  .arquivo ul { list-style: none; padding: 0; margin: 0; }
+  .arquivo li { border-bottom: 1px solid #1e1e1e; padding: 12px 2px; }
+  .arquivo li a { color: #fff; font-weight: 700; font-size: 17px; text-decoration: none; line-height: 1.4; }
+  .arquivo li a:hover { color: #00e68a; }
+  .arquivo li .meta { display: block; color: #888; font-size: 13px; margin-top: 4px; }
+  .arquivo .voltar { display: inline-block; margin: 18px 0 4px; color: #00e68a; font-weight: 700; }
+</style>
+</head>
+<body>
+<header>
+  <div class="header-in">
+    <a href="/"><img src="/images/logo-portal-bobs.png" alt="Portal Bobs"></a>
+    <nav>
+      <a href="/#aovivo">Ao vivo</a>
+      <a href="/#noticias">Notícias</a>
+      <a href="/#reels">Reels</a>
+      <a href="/instagram.html">Instagram</a>
+      <a href="/#sobre">Sobre</a>
+    </nav>
+    <div class="header-btns"><a class="ic ic-ig" href="https://www.instagram.com/portalbobs/" target="_blank" rel="noopener" title="Instagram" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1.2" fill="#fff" stroke="none"/></svg></a><a class="ic ic-yt" href="https://youtube.com/@portalbobs?feature=shared" target="_blank" rel="noopener" title="YouTube" aria-label="YouTube"><svg viewBox="0 0 24 24"><rect x="1.5" y="4" width="21" height="16" rx="4.5" fill="#fff"/><path d="M10 8.8v6.4l5.6-3.2z" fill="#ff0000"/></svg></a><a class="ic ic-x" href="https://x.com/portalbobs" target="_blank" rel="noopener" title="X" aria-label="X"><svg viewBox="0 0 24 24" fill="#000"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a><a class="ic ic-mail" href="mailto:boobsoficialyt@gmail.com" title="E-mail" aria-label="E-mail"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="M3.5 6.5l8.5 6 8.5-6"/></svg></a></div>
+  </div>
+</header>
+<div class="ticker">
+  <span class="ticker-label"><span class="dot"></span>AO VIVO</span>
+  <div class="ticker-viewport"><div class="ticker-track" id="ticker-track"></div></div>
+</div>
+
+<main class="arquivo">
+  <p class="crumb"><a href="/">Portal Bobs</a> / Arquivo</p>
+  <h1>Arquivo — todas as matérias</h1>
+  <p class="sub" id="total-arquivo">503 matérias, da mais recente à mais antiga. Página 1 de 6.</p>
+  <input class="filtro" id="filtro-arquivo" type="search" placeholder="Buscar nesta página... (ex.: calor, concurso, Fortaleza)" aria-label="Buscar nesta página">
+  <ul>
+      <li data-tema="economia"><a href="/materias/receita-paga-lote-malha-fina-ir-dezembro.html">Receita paga hoje R$ 498,5 milhões em restituições da malha fina</a><span class="meta">30 de dezembro de 2026 · Economia</span></li>
+      <li data-tema="esporte"><a href="/materias/fortaleza-acesso-serie-a-2027.html">De volta à elite: Fortaleza fecha 2026 com acesso e título invicto</a><span class="meta">30 de dezembro de 2026 · Esporte</span></li>
+      <li data-tema="esporte"><a href="/materias/corpo-diogenes-encontrado-buzios.html">Corpo do goleiro Diógenes é encontrado em Búzios; tragédia deixa 4 mortos</a><span class="meta">30 de dezembro de 2026 · Esporte</span></li>
+      <li data-tema="policia"><a href="/materias/operacao-litura-porto-velho-faccao-condominios.html">Operação Litura mira facção em condomínios de Porto Velho</a><span class="meta">30 de dezembro de 2026 · Polícia</span></li>
+      <li data-tema="policia"><a href="/materias/operacao-pedro-ii-piaui-cinco-conduzidos-drogas.html">Operação em Pedro II apreende drogas e conduz cinco pessoas no Piauí</a><span class="meta">30 de dezembro de 2026 · Polícia</span></li>
+      <li data-tema="politica"><a href="/materias/elmano-promete-6-mil-policiais-contra-faccoes-ceara.html">Elmano promete 6 mil novos policiais contra as facções no Ceará</a><span class="meta">30 de dezembro de 2026 · Política</span></li>
+      <li data-tema="esporte"><a href="/materias/gabigol-fica-santos-2027-compra-obrigatoria.html">Gabigol fica no Santos até 2027 com compra obrigatória de R$ 30 milhões</a><span class="meta">30 de dezembro de 2026 · Esporte</span></li>
+      <li data-tema="esporte"><a href="/materias/warriors-trocam-draymond-green-anthony-davis.html">Warriors fecham troca bombástica e levam Anthony Davis</a><span class="meta">30 de dezembro de 2026 · Esporte</span></li>
+      <li data-tema="esporte"><a href="/materias/corinthians-libera-andre-exames-napoli.html">Corinthians libera André para exames no Napoli por 11 milhões de euros</a><span class="meta">30 de dezembro de 2026 · Esporte</span></li>
+      <li data-tema="esporte"><a href="/materias/vojvoda-renova-fortaleza-ate-2027.html">Vojvoda renova com o Fortaleza até o fim de 2027</a><span class="meta">30 de dezembro de 2026 · Esporte</span></li>
+      <li data-tema="economia"><a href="/materias/desemprego-5-minima-historica-novembro.html">Desemprego cai para 5% e bate a menor taxa da história do Brasil</a><span class="meta">30 de dezembro de 2026 · Economia</span></li>
+      <li data-tema="esporte"><a href="/materias/ceara-conselho-rejeita-orcamento-2027.html">Conselho do Ceará veta orçamento de R$ 94 milhões para 2027 por unanimidade</a><span class="meta">30 de dezembro de 2026 · Esporte</span></li>
+      <li data-tema="policia"><a href="/materias/pf-indicia-paulo-guedes-operacao-iznop.html">PF indicia Paulo Guedes em caso de pirâmide com criptomoedas</a><span class="meta">30 de dezembro de 2026 · Polícia</span></li>
+      <li data-tema="politica"><a href="/materias/cgu-livros-caucaia-53-milhoes.html">Caucaia pagou R$ 5,3 milhões por livros e 30% ficaram parados no depósito</a><span class="meta">30 de dezembro de 2026 · Política</span></li>
+      <li data-tema="economia"><a href="/materias/braulio-borges-desiste-equipe-trabuco-fazenda.html">Economista desiste da equipe de Trabuco 6 dias após o anúncio</a><span class="meta">30 de dezembro de 2026 · Economia</span></li>
+      <li data-tema="clima"><a href="/materias/vitoria-da-conquista-162-segunda-mais-fria-brasil.html">Suíça baiana: Vitória da Conquista marca 16,2°C e é a 2ª mais fria do Brasil</a><span class="meta">30 de dezembro de 2026 · Clima</span></li>
+      <li data-tema="economia"><a href="/materias/fpm-ultimo-repasse-2026-683-bilhoes.html">Prefeituras recebem hoje o último FPM de 2026: R$ 6,83 bilhões</a><span class="meta">30 de dezembro de 2026 · Economia</span></li>
+      <li data-tema="cultura"><a href="/materias/meran-vargens-morre-acidente-camaca-irma.html">Atriz e professora da UFBA morre em acidente com a irmã no sul da Bahia</a><span class="meta">30 de dezembro de 2026 · Cultura</span></li>
+      <li data-tema="turismo"><a href="/materias/turismo-verao-sp-45-bilhoes.html">Verão em SP deve movimentar R$ 45,2 bilhões e atrair 17,3 milhões de turistas</a><span class="meta">30 de dezembro de 2026 · Turismo</span></li>
+      <li data-tema="policia"><a href="/materias/pm-432-porcoes-drogas-zona-sul-sp.html">PM apreende 432 porções de drogas e prende dois na zona sul de SP</a><span class="meta">30 de dezembro de 2026 · Polícia</span></li>
+      <li data-tema="geral"><a href="/materias/vereador-esposa-irma-morrem-acidente-pr-218.html">Vereador morre com esposa e irmã em acidente na PR-218</a><span class="meta">30 de dezembro de 2026 · Geral</span></li>
+      <li data-tema="famosos"><a href="/materias/resenha-das-amigas-18-cantoras.html">Ludmilla, Luísa Sonza e Melody se unem em projeto com 18 cantoras</a><span class="meta">30 de dezembro de 2026 · Famosos</span></li>
+      <li data-tema="tecnologia"><a href="/materias/google-confirma-roubo-codigo-gemini-4.html">Google confirma roubo de código de dois modelos de IA Gemini</a><span class="meta">30 de dezembro de 2026 · Tecnologia</span></li>
+      <li data-tema="geral"><a href="/materias/incendio-destroi-bloco-m40-uem-maringa.html">Incêndio destrói bloco da UEM em Maringá; obra estava parada há mais de 10 anos</a><span class="meta">30 de dezembro de 2026 · Geral</span></li>
+      <li data-tema="economia"><a href="/materias/fgts-saque-calamidade-noroeste-parana.html">Saque do FGTS de até R$ 6,2 mil liberado para 8 cidades do Noroeste do Paraná</a><span class="meta">30 de dezembro de 2026 · Economia</span></li>
+      <li data-tema="esporte"><a href="/materias/buscas-diogenes-intensificadas-buzios-tres-mortos.html">Buscas por Diógenes são intensificadas em Búzios; mãe, filho e babá morreram</a><span class="meta">30 de dezembro de 2026 · Esporte</span></li>
+      <li data-tema="saude"><a href="/materias/prf-escolta-menino-transplante-rim-porto-alegre.html">PRF escolta menino de 7 anos e ele chega a tempo do transplante de rim</a><span class="meta">30 de dezembro de 2026 · Saúde</span></li>
+      <li data-tema="clima"><a href="/materias/fumaca-densa-persiste-rodovia-duca-serra-macapa.html">Fumaça de incêndio toma rodovia em Macapá e Defesa Civil amplia monitoramento</a><span class="meta">30 de dezembro de 2026 · Clima</span></li>
+      <li data-tema="mundo"><a href="/materias/americanos-retidos-cuba-voos-cancelados.html">Milhares de americanos ficam retidos em Cuba com voos cancelados após ataque dos EUA</a><span class="meta">30 de dezembro de 2026 · Mundo</span></li>
+      <li data-tema="mundo"><a href="/materias/misseis-russos-atingem-kiev-tregua-ano-novo-1-morto-4-feridos.html">Mísseis russos atingem Kiev horas antes da trégua de Ano Novo e deixam 1 morto e 4 feridos</a><span class="meta">30 de dezembro de 2026 · Mundo</span></li>
+      <li data-tema="mundo"><a href="/materias/tres-navios-atingidos-projeteis-ormuz-oma-arabia-saudita.html">Três navios são atingidos por projéteis em Ormuz, Omã e Arábia Saudita</a><span class="meta">30 de dezembro de 2026 · Mundo</span></li>
+      <li data-tema="famosos"><a href="/materias/nattan-carrega-rafa-kalimann-celular-cai-mar-maceio.html">Nattan carrega Rafa Kalimann nas costas na praia e derruba o celular no mar</a><span class="meta">30 de dezembro de 2026 · Famosos</span></li>
+      <li data-tema="prisao"><a href="/materias/preso-foge-papuda-buraco-cerca-recapturado-3h.html">Preso abre buraco na cerca da Papuda, foge e é recapturado em menos de 3 horas</a><span class="meta">30 de dezembro de 2026 · Prisão</span></li>
+      <li data-tema="tecnologia"><a href="/materias/holanda-proibe-oculos-inteligentes-meta.html">Holanda proíbe venda dos óculos inteligentes da Meta</a><span class="meta">30 de dezembro de 2026 · Tecnologia</span></li>
+      <li data-tema="economia"><a href="/materias/exportacoes-brasil-cuba-caem-28-2026.html">Exportações do Brasil para Cuba caem 28% em 2026</a><span class="meta">30 de dezembro de 2026 · Economia</span></li>
+      <li data-tema="saude"><a href="/materias/ministerio-saude-forca-nacional-sus-calor-rio.html">Saúde aciona Força Nacional do SUS contra o calor extremo no Rio</a><span class="meta">30 de dezembro de 2026 · Saúde</span></li>
+      <li data-tema="politica"><a href="/materias/alcolumbre-promulga-reajustes-servidores-judiciario-mpu-senado-tcu.html">Alcolumbre promulga reajustes de servidores do Judiciário, MPU, Senado e TCU</a><span class="meta">30 de dezembro de 2026 · Política</span></li>
+      <li data-tema="saude"><a href="/materias/sarney-melhora-uti-sirio-libanes.html">Sarney melhora na UTI, volta a caminhar e segue sem previsão de alta</a><span class="meta">30 de dezembro de 2026 · Saúde</span></li>
+      <li data-tema="politica"><a href="/materias/kassab-define-equipe-ministerio-cidades.html">Kassab fecha os primeiros nomes da equipe do Ministério das Cidades</a><span class="meta">30 de dezembro de 2026 · Política</span></li>
+      <li data-tema="tecnologia"><a href="/materias/brasil-vence-hackathon-cripto-solana-750-mil.html">Brasil vence o maior hackathon de cripto do mundo e fatura quase US$ 1 milhão</a><span class="meta">30 de dezembro de 2026 · Tecnologia</span></li>
+      <li data-tema="prisao"><a href="/materias/stj-mantem-prisao-adriangelo-barros-pericia-medica.html">STJ mantém preso ex-servidor do TCE de Mato Grosso e cobra perícia médica</a><span class="meta">30 de dezembro de 2026 · Prisão</span></li>
+      <li data-tema="policia"><a href="/materias/piloto-lancha-preso-acidente-buzios-diogenes.html">Piloto é preso após acidente com goleiro do Santos em Búzios</a><span class="meta">30 de dezembro de 2026 · Polícia</span></li>
+      <li data-tema="economia"><a href="/materias/igp-m-fecha-2026-alta-673.html">Inflação do aluguel fecha 2026 em alta de 6,73%, diz FGV</a><span class="meta">30 de dezembro de 2026 · Economia</span></li>
+      <li data-tema="economia"><a href="/materias/magazine-luiza-despenca-20-jd-com.html">Magalu despenca quase 20% na Bolsa após negar acordo com a chinesa JD</a><span class="meta">30 de dezembro de 2026 · Economia</span></li>
+      <li data-tema="politica"><a href="/materias/brasilia-ponto-facultativo-posse-4-5-janeiro.html">Brasília terá ponto facultativo em 4 e 5 de janeiro por causa da posse</a><span class="meta">30 de dezembro de 2026 · Política</span></li>
+      <li data-tema="economia"><a href="/materias/brasil-investiga-dumping-acetato-butila-china-eua.html">Brasil investiga China e EUA por dumping em solvente químico</a><span class="meta">30 de dezembro de 2026 · Economia</span></li>
+      <li data-tema="esporte"><a href="/materias/palmeiras-recusa-40-milhoes-benedetti-udinese.html">Palmeiras diz não a R$ 40 milhões e segura Benedetti para o Paulistão</a><span class="meta">30 de dezembro de 2026 · Esporte</span></li>
+      <li data-tema="entretenimento"><a href="/materias/bluey-sessao-extra-recife-janeiro-2027.html">Bluey ganha sessão extra no Recife em janeiro</a><span class="meta">30 de dezembro de 2026 · Entretenimento</span></li>
+      <li data-tema="mundo"><a href="/materias/trump-ira-armas-cuba.html">Trump diz que armas de Cuba podem ter tecnologia do Irã</a><span class="meta">30 de dezembro de 2026 · Mundo</span></li>
+      <li data-tema="economia"><a href="/materias/fiat-strada-campea-vendas-dezembro-2026.html">Fiat Strada fecha dezembro como o carro mais vendido do Brasil</a><span class="meta">30 de dezembro de 2026 · Economia</span></li>
+      <li data-tema="cultura"><a href="/materias/roraimeira-patrimonio-cultural-nacional.html">Roraimeira vira patrimônio cultural do Brasil por lei</a><span class="meta">30 de dezembro de 2026 · Cultura</span></li>
+      <li data-tema="corridas"><a href="/materias/fabio-jesus-correia-sao-silvestre-101.html">Ex-coletor de lixo, Fábio Jesus quer o pódio na São Silvestre</a><span class="meta">30 de dezembro de 2026 · Corridas</span></li>
+      <li data-tema="educacao"><a href="/materias/fachin-libera-440-milhoes-fundef-pernambuco.html">Fachin libera R$ 440 milhões do Fundef para Pernambuco</a><span class="meta">30 de dezembro de 2026 · Educação</span></li>
+      <li data-tema="esporte"><a href="/materias/rafaela-silva-anuncia-primeiro-filho.html">Rafaela Silva anuncia a chegada do primeiro filho</a><span class="meta">30 de dezembro de 2026 · Esporte</span></li>
+      <li data-tema="policia"><a href="/materias/mpsc-cobra-explicacoes-incendio-lar-idosos-porto-belo.html">MP cobra explicações por incêndio que matou 14 idosos em Porto Belo</a><span class="meta">30 de dezembro de 2026 · Polícia</span></li>
+      <li data-tema="entretenimento"><a href="/materias/motoboy-grinch-sao-paulo.html">Motoboy vira o Grinch e entrega presentes em São Paulo</a><span class="meta">30 de dezembro de 2026 · Entretenimento</span></li>
+      <li data-tema="economia"><a href="/materias/agrese-suspende-tarifa-agua-itabaianinha.html">Após 67 cortes de água, taxa é suspensa em Itabaianinha</a><span class="meta">30 de dezembro de 2026 · Economia</span></li>
+      <li data-tema="policia"><a href="/materias/pf-pm-apreendem-109-kg-maconha-foz-do-iguacu.html">PF e PM apreendem 109 kg de maconha trazida do Paraguai pelo Rio Paraná</a><span class="meta">30 de dezembro de 2026 · Polícia</span></li>
+      <li data-tema="geral"><a href="/materias/jovem-vende-pacoca-semaforo-gurupi.html">Após 10 &#x27;nãos&#x27;, jovem comemora a 1ª paçoquinha vendida em Gurupi</a><span class="meta">30 de dezembro de 2026 · Geral</span></li>
+      <li data-tema="famosos"><a href="/materias/clint-eastwood-morre-96-anos.html">Morre Clint Eastwood, lenda do cinema, aos 96 anos</a><span class="meta">30 de dezembro de 2026 · Famosos</span></li>
+      <li data-tema="policia"><a href="/materias/homem-furta-hamburgueria-recanto-emas.html">Homem é preso após furtar hamburgueria no Recanto das Emas</a><span class="meta">30 de dezembro de 2026 · Polícia</span></li>
+      <li data-tema="saude"><a href="/materias/piaui-recebe-400-doses-vacina-mpox.html">Piauí recebe 400 doses da vacina contra a mpox</a><span class="meta">30 de dezembro de 2026 · Saúde</span></li>
+      <li data-tema="entretenimento"><a href="/materias/melhores-piores-filmes-2026-rotten-tomatoes.html">Os melhores e os piores filmes de 2026, segundo a crítica</a><span class="meta">30 de dezembro de 2026 · Entretenimento</span></li>
+      <li data-tema="educacao"><a href="/materias/piaui-lidera-obmep-2026-420-medalhas.html">Piauí lidera o Brasil na Olimpíada de Matemática e conquista 420 medalhas</a><span class="meta">30 de dezembro de 2026 · Educação</span></li>
+      <li data-tema="educacao"><a href="/materias/amazonas-cancela-abono-fundeb-2026.html">Amazonas cancela abono do Fundeb e frustra professores em 2026</a><span class="meta">30 de dezembro de 2026 · Educação</span></li>
+      <li data-tema="clima"><a href="/materias/vendaval-muquem-sao-francisco-52-familias-fora-de-casa.html">Vendaval destrói casas e deixa 52 famílias fora de casa no oeste da Bahia</a><span class="meta">30 de dezembro de 2026 · Clima</span></li>
+      <li data-tema="esporte"><a href="/materias/goias-encerra-negociacao-vasco-lucas-rodrigues.html">Goiás encerra negociação com o Vasco por Lucas Rodrigues</a><span class="meta">30 de dezembro de 2026 · Esporte</span></li>
+      <li data-tema="famosos"><a href="/materias/vini-jr-volta-europa-apos-ferias-alagoas.html">Vini Jr. se despede do Brasil e volta à Europa após dias em Alagoas</a><span class="meta">30 de dezembro de 2026 · Famosos</span></li>
+      <li data-tema="politica"><a href="/materias/alpb-aprova-pec-poluicao-costeira-paraiba.html">Paraíba aprova PEC e endurece contra a poluição nas praias</a><span class="meta">30 de dezembro de 2026 · Política</span></li>
+      <li data-tema="policia"><a href="/materias/prf-operacao-natal-rn-sem-mortes.html">Operação Natal termina sem mortes nas rodovias do Rio Grande do Norte</a><span class="meta">30 de dezembro de 2026 · Polícia</span></li>
+      <li data-tema="esporte"><a href="/materias/flamengo-vence-cruzeiro-90-77-nbb.html">Flamengo vence o Cruzeiro por 90 a 77 e fecha 2026 com cinco vitórias seguidas no NBB</a><span class="meta">30 de dezembro de 2026 · Esporte</span></li>
+      <li data-tema="geral"><a href="/materias/rodoviarios-encerram-greve-onibus-rio.html">Rodoviários encerram greve e ônibus voltam a circular no Rio</a><span class="meta">30 de dezembro de 2026 · Geral</span></li>
+      <li data-tema="policia"><a href="/materias/cao-farejador-encontra-1300-porcoes-cocaina-campinas.html">Cão farejador encontra 1.300 porções de cocaína sob piso falso em Campinas</a><span class="meta">30 de dezembro de 2026 · Polícia</span></li>
+      <li data-tema="geral"><a href="/materias/bitrem-pega-fogo-br-381-motorista-morre-belo-oriente.html">Bitrem de combustível pega fogo na BR-381 e motorista morre em MG</a><span class="meta">30 de dezembro de 2026 · Geral</span></li>
+      <li data-tema="saude"><a href="/materias/sao-paulo-sem-primeira-dose-vacina-mpox.html">São Paulo esgota 1ª dose da vacina contra mpox nas 17 unidades</a><span class="meta">30 de dezembro de 2026 · Saúde</span></li>
+      <li data-tema="economia"><a href="/materias/lotofacil-3866-dois-ganhadores-dividem-premio.html">Duas apostas dividem prêmio de R$ 1,47 milhão na Lotofácil</a><span class="meta">30 de dezembro de 2026 · Economia</span></li>
+      <li data-tema="policia"><a href="/materias/coronel-costa-silva-morto-veleiro-ubatuba.html">Coronel ex-candidato ao governo de SP morre a tiro em veleiro em Ubatuba</a><span class="meta">30 de dezembro de 2026 · Polícia</span></li>
+      <li data-tema="policia"><a href="/materias/empresario-preso-pf-saque-banpara-ananindeua.html">Empresário é preso pela PF dentro de agência do Banpará em Ananindeua</a><span class="meta">30 de dezembro de 2026 · Polícia</span></li>
+      <li data-tema="politica"><a href="/materias/kassab-anuncia-equipe-ministerio-cidades.html">Kassab anuncia os 6 primeiros nomes da equipe do Ministério das Cidades</a><span class="meta">30 de dezembro de 2026 · Política</span></li>
+      <li data-tema="ciencia"><a href="/materias/kilauea-bate-recorde-lava-episodio-59.html">Vulcão Kilauea bate recorde com fonte de lava de 200 metros</a><span class="meta">30 de dezembro de 2026 · Ciência</span></li>
+      <li data-tema="mundo"><a href="/materias/lula-telefona-diaz-canel-solidariedade-cuba.html">Lula liga para Díaz-Canel e presta solidariedade a Cuba após ataque dos EUA</a><span class="meta">30 de dezembro de 2026 · Mundo</span></li>
+      <li data-tema="policia"><a href="/materias/jovem-19-anos-presa-trafico-rio-branco-acre.html">Jovem de 19 anos é presa com cocaína e skunk em Rio Branco</a><span class="meta">30 de dezembro de 2026 · Polícia</span></li>
+      <li data-tema="clima"><a href="/materias/amapa-calor-vermelho-queimadas-emergencia.html">Amapá em alerta vermelho: calor extremo até 4 de janeiro e queimadas em alta</a><span class="meta">30 de dezembro de 2026 · Clima</span></li>
+      <li data-tema="economia"><a href="/materias/tesouro-projeta-deficit-05-pib-meta-cumprida.html">Tesouro prevê rombo de até 0,5% do PIB em 2026 e garante meta fiscal</a><span class="meta">30 de dezembro de 2026 · Economia</span></li>
+      <li data-tema="turismo"><a href="/materias/cabeca-dagua-cachoeira-catoa-parana-tocantins.html">Guia filma cabeça d&#x27;água em cachoeira de 100 metros no Tocantins</a><span class="meta">30 de dezembro de 2026 · Turismo</span></li>
+      <li data-tema="saude"><a href="/materias/fiocruz-alerta-covid-casos-graves-crescem-brasil.html">Covid volta a subir no Brasil e Fiocruz alerta para casos graves</a><span class="meta">30 de dezembro de 2026 · Saúde</span></li>
+      <li data-tema="clima"><a href="/materias/temporal-ananindeua-15-casas-danificadas-258-moradores-sem-agua-energia.html">Temporal destelha 15 casas e deixa 258 moradores sem água e luz em Ananindeua</a><span class="meta">30 de dezembro de 2026 · Clima</span></li>
+      <li data-tema="policia"><a href="/materias/tambor-16-pernas-aterro-itariri-sp.html">Tambor com 16 pernas é achado em aterro no interior de SP</a><span class="meta">30 de dezembro de 2026 · Polícia</span></li>
+      <li data-tema="geral"><a href="/materias/turista-morre-salva-esposa-filhos-afogamento-rio-tocantins.html">Pai morre afogado após salvar esposa e filhos no Rio Tocantins</a><span class="meta">30 de dezembro de 2026 · Geral</span></li>
+      <li data-tema="policia"><a href="/materias/operacao-festas-seguras-para-25-prisoes-salinopolis.html">Operação no Pará prende 25 e fiscaliza praias de Salinópolis e Mosqueiro</a><span class="meta">30 de dezembro de 2026 · Polícia</span></li>
+      <li data-tema="geral"><a href="/materias/burro-morre-cemiterio-enterro-dono-colinas-tocantins.html">Burro morre no cemitério durante o enterro do antigo dono no Tocantins</a><span class="meta">30 de dezembro de 2026 · Geral</span></li>
+      <li data-tema="policia"><a href="/materias/pf-prende-foragido-porto-do-rio-caminhao-conteiner.html">PF prende foragido dirigindo caminhão de contêiner no Porto do Rio</a><span class="meta">30 de dezembro de 2026 · Polícia</span></li>
+      <li data-tema="policia"><a href="/materias/pm-apreende-60-kg-drogas-esconderijo-piso-bertioga.html">PM encontra quase 60 kg de drogas escondidos sob o piso em Bertioga</a><span class="meta">30 de dezembro de 2026 · Polícia</span></li>
+      <li data-tema="policia"><a href="/materias/thays-ferreira-desaparecida-recife-joao-pessoa.html">Estudante some em viagem de moto do Recife a João Pessoa e mototaxista é preso</a><span class="meta">30 de dezembro de 2026 · Polícia</span></li>
+      <li data-tema="geral"><a href="/materias/caso-orelha-maior-fake-news-2026.html">Caso Orelha é apontado como a maior fake news de 2026</a><span class="meta">30 de dezembro de 2026 · Geral</span></li>
+      <li data-tema="policia"><a href="/materias/pf-pm-apreendem-109-kg-maconha-foz-iguacu.html">PF e PM apreendem 109 kg de maconha trazida do Paraguai em Foz do Iguaçu</a><span class="meta">30 de dezembro de 2026 · Polícia</span></li>
+      <li data-tema="ciencia"><a href="/materias/nature-volta-ao-ar-apos-incidente-cibernetico.html">Nature volta ao ar após 5 dias fora por incidente de cibersegurança</a><span class="meta">30 de dezembro de 2026 · Ciência</span></li>
+      <li data-tema="mundo"><a href="/materias/lei-antidesmatamento-ue-vigora-agro-brasileiro.html">Lei antidesmatamento da Europa entra em vigor e mira o agro brasileiro</a><span class="meta">30 de dezembro de 2026 · Mundo</span></li>
+      <li data-tema="politica"><a href="/materias/pedro-rousseff-pt-comissao-etica-maioridade-penal.html">PT abre ética contra Pedro Rousseff e ele responde citando Lula</a><span class="meta">30 de dezembro de 2026 · Política</span></li>
+      <li data-tema="economia"><a href="/materias/brasil-3-milhoes-veiculos-vendidos-2026.html">Brasil volta a vender 3 milhões de veículos em um ano</a><span class="meta">30 de dezembro de 2026 · Economia</span></li>
+  </ul>
+  <div style="margin-top:18px"><a class="voltar" style="float:right" href="/arquivo-2.html">Mais antigas →</a></div>
+  <a class="voltar" href="/">← Voltar para a home</a>
+  <p style="color:#888;font-size:13px;text-align:center;border-top:1px solid #1e1e1e;padding-top:16px;margin:28px 0 0;">© 2026 Portal Bobs — Todos os direitos reservados. É proibida a reprodução total ou parcial desta matéria sem autorização.</p>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="/images/logo-portal-bobs.png" alt="Portal Bobs"><br>
+    Portal Bobs — Brasil<br>
+    Siga no Instagram: <a href="https://www.instagram.com/portalbobs/" target="_blank" rel="noopener">@portalbobs</a><br>
+    YouTube: <a href="https://youtube.com/@portalbobs?feature=shared" target="_blank" rel="noopener">@portalbobs</a><br>
+    X: <a href="https://x.com/portalbobs" target="_blank" rel="noopener">@portalbobs</a><br>
+    E-mail: <a href="mailto:boobsoficialyt@gmail.com">boobsoficialyt@gmail.com</a><br>
+    © 2026 Portal Bobs — Todos os direitos reservados
+  </div>
+</footer>
+<script>
+(function () {
+  var track = document.getElementById('ticker-track');
+  if (!track) return;
+  var FALLBACK = [{"t": "Trave cai e mata menino de 7 anos em campo de futebol no Ceará", "u": "/materias/crianca-morre-trave-maranguape.html"}, {"t": "5 praias do Ceará mais procuradas para o fim de ano", "u": "/materias/praias-fim-de-ano.html"}, {"t": "Maria Cecília é o nome mais registrado no Ceará pelo 3º ano seguido", "u": "/materias/nomes-ceara-2026.html"}, {"t": "Lelê Villar volta ao Brasil após 17 meses presa na Rússia", "u": "/materias/lele-villar-volta.html"}, {"t": "Cuba rompe com os EUA após ataque e ordena saída de diplomatas", "u": "/materias/cuba-rompe-eua.html"}, {"t": "Redenção-CE faz 158 anos com festa e shows gratuitos", "u": "/materias/redencao-158.html"}, {"t": "Cidade de Goiás faz 300 anos com festa gratuita de 3 dias", "u": "/materias/cidade-goias.html"}, {"t": "São Paulo ferve: cidade registra 37,2°C, o dia mais quente do ano", "u": "/materias/calor-sp.html"}, {"t": "Incêndio em lar de idosos deixa 14 mortos na noite de Natal em SC", "u": "/materias/incendio-sc.html"}, {"t": "Lula anuncia Kassab nas Cidades e Fátima Bezerra nas Mulheres", "u": "/materias/kassab-fatima.html"}, {"t": "Fachin dá 5 dias para Mendonça se defender no caso Master", "u": "/materias/fachin-mendonca.html"}, {"t": "Litoral de SP no limite: Sabesp alerta risco de falta de água no Réveillon", "u": "/materias/sabesp-litoral.html"}, {"t": "Maiara diz “sim”: cantora é surpreendida com pedido de casamento", "u": "/materias/maiara-noivado.html"}, {"t": "Flaco e Gómez encaram Messi na final do Rei da América", "u": "/materias/rei-america.html"}, {"t": "Réveillon de Fortaleza: shows pagos por patrocínio e 2,7 milhões de pessoas na festa", "u": "/materias/reveillon-fortaleza.html"}, {"t": "Réveillon de Copacabana terá o maior palco da história e show de 2.027 drones", "u": "/materias/copacabana.html"}, {"t": "Recife e Olinda fecham 2026 ao som do frevo em prévias de Carnaval", "u": "/materias/frevo-recife.html"}, {"t": "Juazeiro do Norte premia 201 alunos campeões em olimpíadas", "u": "/materias/juazeiro-alunos.html"}, {"t": "Natal no interior da Bahia já atraiu 250 mil visitantes", "u": "/materias/natal-coite.html"}, {"t": "Pomerode reúne 164 Brasílias e bate recorde brasileiro", "u": "/materias/pomerode-brasilia.html"}, {"t": "BH recebe 2027 com fogos na Pampulha após 6 anos", "u": "/materias/bh-pampulha.html"}, {"t": "Réveillon em Amontada: regata e 2 dias de festa em Caetanos", "u": "/materias/regata-caetanos.html"}, {"t": "Brasil fecha 2026 com superávit de US$ 78,5 bilhões no comércio exterior", "u": "/materias/comercio-exterior.html"}, {"t": "PF prende advogado que incitava atentado contra Lula", "u": "/materias/pf-prende-advogado.html"}, {"t": "Operação Verão: 108 prisões e quase mil ocorrências no litoral do PR", "u": "/materias/operacao-verao.html"}, {"t": "Alerta vermelho de calor extremo atinge 10 estados e o DF", "u": "/materias/calor-extremo.html"}, {"t": "Bolsa Família 2027: pagamento em 4 dias; veja a data pelo NIS", "u": "/materias/bolsa-familia-2027.html"}, {"t": "Salário mínimo sobe para R$ 1.743 a partir de 1º de janeiro", "u": "/materias/salario-minimo-2027.html"}, {"t": "Mega da Virada: prêmio de R$ 1 bilhão e sorteio em 1º de janeiro", "u": "/materias/mega-virada.html"}];
+  function render(items) {
+    track.innerHTML = '';
+    var list = items.concat(items);
+    list.forEach(function (it) {
+      var a = document.createElement('a');
+      a.href = it.u; a.textContent = it.t;
+      if (it.u.indexOf('http') === 0) { a.target = '_blank'; a.rel = 'noopener'; }
+      track.appendChild(a);
+      var s = document.createElement('span');
+      s.className = 'sep'; s.textContent = '\u2022';
+      track.appendChild(s);
+    });
+  }
+  render(FALLBACK);
+  var lastFirst = '';
+  function refresh() {
+    var feeds = [
+      'https://api.rss2json.com/v1/api.json?rss_url=' + encodeURIComponent('https://news.google.com/rss?hl=pt-BR&gl=BR&ceid=BR:pt-419'),
+      'https://api.rss2json.com/v1/api.json?rss_url=' + encodeURIComponent('https://feeds.bbci.co.uk/portuguese/rss.xml')
+    ];
+    Promise.all(feeds.map(function (u) {
+      return fetch(u).then(function (r) { return r.json(); }).catch(function () { return null; });
+    })).then(function (res) {
+      var seen = {}, items = [];
+      res.forEach(function (d) {
+        (d && d.items || []).forEach(function (it) {
+          var t = (it.title || '').trim();
+          if (t && !seen[t] && it.link) { seen[t] = 1; items.push({ t: t, u: it.link }); }
+        });
+      });
+      if (items.length && items[0].t !== lastFirst) { lastFirst = items[0].t; render(items.slice(0, 14)); }
+    }).catch(function () {});
+  }
+  refresh();
+  setInterval(refresh, 10 * 60 * 1000);
+  document.addEventListener('visibilitychange', function () { if (!document.hidden) refresh(); });
+})();
+</script>
+
+<script>
+(function () {
+  var campo = document.getElementById('filtro-arquivo');
+  var itens = document.querySelectorAll('.arquivo ul li');
+  var total = document.getElementById('total-arquivo');
+  function norm(x) { return (x || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
+  campo.addEventListener('input', function () {
+    var q = norm(campo.value.trim());
+    var vis = 0;
+    itens.forEach(function (li) {
+      var ok = !q || norm(li.textContent).indexOf(q) !== -1;
+      li.style.display = ok ? '' : 'none';
+      if (ok) vis++;
+    });
+    total.textContent = vis + (vis === 1 ? ' matéria encontrada nesta página.' : ' matérias encontradas nesta página.');
+  });
+})();
+</script>
+</body>
+</html>
