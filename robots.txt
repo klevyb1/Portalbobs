@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://portalbobs.vercel.app/sitemap.xml
